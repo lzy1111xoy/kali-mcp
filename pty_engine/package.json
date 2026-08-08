@@ -1,0 +1,16 @@
+{
+  "name": "kali-pty-engine",
+  "version": "1.0.0",
+  "description": "Node.js PTY engine for Kali-MCP",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-pty": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
